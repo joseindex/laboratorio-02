@@ -1,6 +1,8 @@
 import json
 from datetime import datetime
+
 import random
+
 
 
 def cargar_tasas(ruta):
@@ -42,6 +44,8 @@ def actualizar_tasas(ruta):
 
 # Ejemplo de uso
 if __name__ == "__main__":
+    
+
     # Actualizar las tasas
     actualizar_tasas("data/tasas.json")
     tasas = cargar_tasas("data/tasas.json")
